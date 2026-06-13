@@ -1,0 +1,6 @@
+{
+  "name": "WanderWise",
+  "description": "An AI Travel Co-Pilot that helps travelers plan, adapt, and recover when travel goes wrong.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
